@@ -84,7 +84,7 @@ jobs:
         run: chmod +x tests/SchaerbeekMunicipality.E2E.Tests/bin/Release/net10.0/.playwright/node/*/node
 
       - name: Cache Playwright browsers
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         id: playwright-cache
         with:
           path: ~/.cache/ms-playwright
